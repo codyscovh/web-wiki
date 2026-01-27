@@ -16,3 +16,6 @@ Ctrl + Shift + R
 MacOS
 Command + Option + R
 Command + Shift + R
+
+
+This is a test of EDIT and push via Git.
