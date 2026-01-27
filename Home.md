@@ -1,21 +1,40 @@
 # Welcome to the web wiki!
+## Welcome to the web wiki!
+### Welcome to the web wiki!
 
-To improve this website:
 
-1. Install Git client on your device
-2. Clone the repository
-3. 
+To improve this website and wiki:
+
+1. Install Git client on your device:
+
+`sudo apt install -y git`
+
+2. Clone the "web" and "web.wiki" repository:
+
+`git clone git@github.com:codyscovh/web.git`
+
+`git clone git@github.com:codyscovh/web.wiki.git`
+
+3. EDIT/Inspect  the code:
+
+4. 
+
+
 
 
 To force refresh (reload) to the whole web page in your 
-Web browser press the following keyboard shortcut:
+Web browser press the following 
 
-_Windows/Linux_
+
+_Windows/Linux keyboard shortcut:_ 
+
 Ctrl + Shift + R
 
-_MacOS_
+_MacOS keyboard shortcut:_
+
 Command + Option + R
+
 Command + Shift + R
 
 
-This is a test of EDIT and push via Git.
+
