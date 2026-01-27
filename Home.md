@@ -7,6 +7,12 @@ To improve this website:
 3. 
 
 
-To refresh (reload) the whole web page press:
+To force refresh (reload) to the whole web page in your 
+Web browser press the following keyboard shortcut:
+
+Windows/Linux
 Ctrl + Shift + R
 
+MacOS
+Command + Option + R
+Command + Shift + R
