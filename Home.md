@@ -10,10 +10,10 @@ To improve this website:
 To force refresh (reload) to the whole web page in your 
 Web browser press the following keyboard shortcut:
 
-Windows/Linux
+_Windows/Linux_
 Ctrl + Shift + R
 
-MacOS
+_MacOS_
 Command + Option + R
 Command + Shift + R
 
